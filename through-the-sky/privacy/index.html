@@ -16,22 +16,40 @@
     </header>
     <img class="title-art" src="../../assets/through-the-sky.png" alt="Through the Sky">
     <h1>Privacy Policy</h1>
-    <p class="muted">Effective date: 29 November 2026<br>
+    <p class="muted">Updated 28 December 2026<br>
       Developer: Vasiqo Studios · <a href="mailto:vburcaliyev@gmail.com">vburcaliyev@gmail.com</a></p>
 
     <h2>Summary</h2>
-    <p>Through the Sky is a single-player game. It has no accounts, no chat and no analytics.
-      Your progress is stored only on your device. The game shows rewarded ads only when you
-      choose to watch one (to revive, to double a run's coins, or to unlock two characters).
+    <p>Through the Sky is a single-player game. You can play offline. You do not
+      need to register, enter a password or sign in. Starting with Android version
+      0.13.0, the game automatically uses a guest account for promo rewards when online.
+      The game shows rewarded ads only when you choose to watch one (to revive,
+      to double a run's coins, or to unlock characters).
       These ads are provided by Google AdMob, which collects some data as described below.</p>
 
     <h2>Data the game itself keeps</h2>
     <ul>
       <li>Game progress and settings (coins, upgrades, characters, best score, sound, steering
-        and language) are saved in a file on your device. They are never sent to us.
-        Uninstalling the game deletes them.</li>
-      <li>We do not collect your name, email address, contacts, photos or precise location.</li>
+        and language) and delivered reward receipts are saved on your device.
+        The promo service does not back up your wallet or game progress.</li>
+      <li>The game does not ask for your name, email address, contacts, photos or precise location.</li>
     </ul>
+
+    <h2>Guest sessions and promo codes</h2>
+    <p>When you launch or return to the game online, or open the Shop, the game
+      checks for undelivered rewards. In versions with promo codes enabled, this
+      check automatically creates an anonymous guest account with Supabase or
+      restores an existing session, even if you have never entered a code.
+      Supabase assigns a random guest ID and processes connection
+      information such as your IP address. We use this ID to check eligibility, prevent
+      duplicate claims and deliver rewards after interruptions. Android protects the
+      session token separately from your game save.</p>
+    <p>When you redeem a code, we send it over an encrypted connection. We keep the
+      guest ID, offer reference, receipt ID, reward amount and claim and delivery times
+      on the server. We count attempts to limit abuse. We retain guest and claim records
+      while needed to deliver rewards, enforce offer limits and resolve disputes. We
+      delete or de-identify them when no longer needed. Supabase may keep operational
+      logs according to its service settings.</p>
 
     <h2>Advertising (Google AdMob)</h2>
     <p>To keep an ad ready and to show the ads you choose to watch, the Google Mobile Ads SDK
@@ -60,8 +78,13 @@
       store your payment details.</p>
 
     <h2>Data deletion and contact</h2>
-    <p>All game data is on your device; uninstalling the game removes it. For questions or
-      requests, email <a href="mailto:vburcaliyev@gmail.com">vburcaliyev@gmail.com</a>.</p>
+    <p>Clearing app data or uninstalling can remove local progress and your access to
+      the guest account. It does not delete server records. Before uninstalling, open
+      Shop → Promo code → Copy guest ID. To request deletion of your guest account
+      and associated records, email <a href="mailto:vburcaliyev@gmail.com">vburcaliyev@gmail.com</a>
+      with that ID. We may need to verify your request. Never send a password or session
+      token. If you have already lost access, you can still contact us.
+      We use your email address and the details you provide to handle your request.</p>
 
     <h2>Changes</h2>
     <p>If this policy changes, the new version will be published at this address with a new
